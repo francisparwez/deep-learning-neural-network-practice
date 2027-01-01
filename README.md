@@ -5,6 +5,7 @@
 - **Beginner Level:** Question 1 completed (of 20).
 - **Intermediate Level:** Not started.
 - **Completed Exercises:** 1/40.
+- **Revision Practice:** Previously covered tensor concepts were revisited in `00_practice.py`.
 
 ## Question 1 — Inspect and Manipulate Tensors (DL)
 
@@ -12,7 +13,7 @@
 
 ### Implementation
 
-The solution is implemented in `01_inspect__manipulate_tensors.py` using **PyTorch** and **NumPy**. It covers:
+The original solution is implemented in `01_inspect__manipulate_tensors.py` using **PyTorch** and **NumPy**. The same Question 1 concepts were subsequently practiced again in `00_practice.py`. This revision revisits the existing exercise rather than introducing a new question, so the completed-exercise count remains 1/40. Both scripts cover:
 
 1. **Tensor creation:** Creates 1D, 2D, and 3D PyTorch tensors, including a 3 × 4 matrix and a batch of two 3 × 3 matrices.
 2. **Tensor inspection:** Displays each tensor's values, shape, number of dimensions, data type, and total number of elements using `shape`, `ndim`, `dtype`, and `numel()`.
@@ -43,8 +44,16 @@ The solution is implemented in `01_inspect__manipulate_tensors.py` using **PyTor
 
 ### Run the Script
 
+Run the original Question 1 solution:
+
 ```bash
 python 01_inspect__manipulate_tensors.py
+```
+
+Run the revision practice script:
+
+```bash
+python 00_practice.py
 ```
 
 Ensure PyTorch and NumPy are installed in your Python environment before running the script.
